@@ -131,7 +131,7 @@ graph TD
 | 作品海报 | `assets/posters/last-hand.jpg` | ✅ |
 | 作品视频 1 | `16b5f3142b47c6de63bca6cb53125b80.mp4` | ✅ |
 | 作品视频 2 | `a96ad355dae5e2a5f6372b601cc46d0.mp4` | ✅ |
-| 小游戏 | `games/index.html` | ✅ |
+| 小游戏 | `games/climb100/index.html` | ✅ |
 
 ---
 
