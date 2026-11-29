@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>huama — 数字媒体作品集</title>
+  <meta name="description" content="huama 的个人作品集。来自上海，在成都读数字媒体技术。视频剪辑、游戏、数字影像与可直接游玩的网页小游戏。">
+  <meta name="theme-color" content="#0b0b0c">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0b0c'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23ff5b36'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="enhance.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#top" aria-label="huama，回到首页">
+      huama<span class="brand__dot">.</span>
+    </a>
+
+    <nav class="site-nav" aria-label="主导航">
+      <a href="#about" data-nav="about"><span class="nav__num">01</span><span>关于</span></a>
+      <a href="#work" data-nav="work"><span class="nav__num">02</span><span>作品</span></a>
+      <a href="#contact" data-nav="contact"><span class="nav__num">03</span><span>联系</span></a>
+    </nav>
+
+    <div class="header-end">
+      <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false" aria-label="环境音 OFF，点击开启背景音" title="可选环境音，不会自动播放" data-ready="false" aria-hidden="true">
+        <span class="sound-toggle__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="sound-toggle__copy" aria-hidden="true">
+          <span class="sound-toggle__name">环境音</span>
+          <span class="sound-toggle__state" id="sound-state">OFF</span>
+        </span>
+      </button>
+      <p class="header-meta">
+        <span class="header-meta__dot" aria-hidden="true"></span>
+        <span>SHANGHAI&nbsp; <time data-clock>--:--</time></span>
+      </p>
+    </div>
+    <span class="scroll-progress" id="scroll-progress" aria-hidden="true"></span>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__top">
+        <p class="eyebrow"><span class="eyebrow__mark" aria-hidden="true"></span>DIGITAL MEDIA PORTFOLIO <span class="eyebrow__sep">/</span> <span class="eyebrow__year">2026</span></p>
+        <p class="hero__location">上海 <span aria-hidden="true">→</span> 成都 <span class="hero__slash">/</span> 大一在读</p>
+      </div>
+
+      <div class="hero__main">
+        <div class="hero__copy">
+          <h1 class="hero__title" id="hero-title" data-kinetic>huama<span class="hero__dot">.</span></h1>
+          <p class="hero__tagline">把灵感，<em>剪</em>进每一帧。</p>
+
+          <div class="hero__bottomline">
+            <p class="hero__intro">来自上海，在成都读数字媒体。喜欢用剪辑建立节奏，也喜欢从游戏和代码里，找到下一个好玩的想法。</p>
+            <a class="hero__cta" href="#work">
+              <span>看看作品</span>
+              <span class="hero__cta-arrow" aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <p class="hero__visual-label"><span>SELECTED FRAMES</span><span>2026</span></p>
+
+          <figure class="hero-frame hero-frame--hive">
+            <img src="assets/posters/hive.jpg" width="1280" height="720" alt="" decoding="async" fetchpriority="high">
+            <figcaption><span>FRAME 02</span><span>HIVE / 2026</span></figcaption>
+          </figure>
+
+          <figure class="hero-frame hero-frame--last">
+            <img src="assets/posters/last-hand.jpg" width="1280" height="720" alt="" decoding="async" fetchpriority="high">
+            <figcaption><span>FRAME 01</span><span>THE LAST HAND / 2026</span></figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="hero__footer">
+        <a class="scroll-cue" href="#about">
+          <span class="scroll-cue__line" aria-hidden="true"></span>
+          <span>SCROLL TO EXPLORE</span>
+        </a>
+        <p class="hero__note">剪辑 / 游戏 / 代码 / 影像</p>
+        <p class="hero__count">03 PROJECTS<br>SELECTED WORK</p>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span>视频剪辑</span><span class="marquee__star">✳</span>
+          <span>VIDEO EDITING</span><span class="marquee__star">✳</span>
+          <span>游戏影像</span><span class="marquee__star">✳</span>
+          <span>GAME CULTURE</span><span class="marquee__star">✳</span>
+          <span>C++ 基础</span><span class="marquee__star">✳</span>
+          <span>DIGITAL MEDIA</span><span class="marquee__star">✳</span>
+        </div>
+        <div class="marquee__group">
+          <span>视频剪辑</span><span class="marquee__star">✳</span>
+          <span>VIDEO EDITING</span><span class="marquee__star">✳</span>
+          <span>游戏影像</span><span class="marquee__star">✳</span>
+          <span>GAME CULTURE</span><span class="marquee__star">✳</span>
+          <span>C++ 基础</span><span class="marquee__star">✳</span>
+          <span>DIGITAL MEDIA</span><span class="marquee__star">✳</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="section-label" data-reveal>
+        <span class="section-label__num">01</span>
+        <span class="section-label__rule" aria-hidden="true"></span>
+        <span class="section-label__en">ABOUT</span>
+        <span class="section-label__zh">关于我</span>
+      </div>
+
+      <div class="about-panel" data-reveal style="--delay: .08s">
+        <div class="about-intro">
+          <p class="about-kicker">来自上海 / 现居成都</p>
+          <h2 class="about-title" id="about-title" data-kinetic>屏幕之外，<br>先认识我。</h2>
+          <p class="about-lead">游戏和剪辑，是我走进数字媒体的两个入口。一个给我素材和想象，另一个教我把它们组织成节奏。</p>
+
+          <dl class="about-facts">
+            <div>
+              <dt>学校</dt>
+              <dd>四川传媒学院</dd>
+            </div>
+            <div>
+              <dt>专业</dt>
+              <dd>数字媒体技术<br>（中外合办）</dd>
+            </div>
+            <div>
+              <dt>年级</dt>
+              <dd>大一在读</dd>
+            </div>
+            <div>
+              <dt>坐标</dt>
+              <dd>上海 → 成都</dd>
+            </div>
+            <div class="about-facts__skills">
+              <dt>技能</dt>
+              <dd class="about-skill-tags">
+                <span>视频剪辑</span>
+                <span>画面节奏</span>
+                <span>镜头衔接</span>
+                <span>C++ 基础</span>
+              </dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="about-detail">
+          <p class="about-statement">我喜欢从“玩”开始——把喜欢的东西拆开看，再试着用自己的方式做出来。</p>
+
+          <p class="interests-label"><span>兴趣</span><span>INTERESTS</span></p>
+          <ol class="interests">
+            <li>
+              <span class="interest-num">01</span>
+              <span class="interest-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="6" width="18" height="12" rx="2"></rect>
+                  <path d="M9 4l3 2 3-2M10 10l5 3-5 3z"></path>
+                </svg>
+              </span>
+              <div>
+                <h3>视频剪辑</h3>
+                <p>平时喜欢剪辑视频，主要以游戏视频为主。对画面节奏、镜头衔接和内容表达，有一定的实践经验。</p>
+              </div>
+            </li>
+            <li>
+              <span class="interest-num">02</span>
+              <span class="interest-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7.5 8h9a4.5 4.5 0 0 1 4.5 4.5v.8a3.7 3.7 0 0 1-6.7 2.2l-.7-.9h-3.2l-.7.9a3.7 3.7 0 0 1-6.7-2.2v-.8A4.5 4.5 0 0 1 7.5 8Z"></path>
+                  <path d="M7 11v3M5.5 12.5h3M16 11.5h.01M18 13.5h.01"></path>
+                </svg>
+              </span>
+              <div>
+                <h3>打游戏</h3>
+                <p>课余放松的方式，也是我剪辑素材的主要来源。游戏让我对数字媒体领域产生了更多兴趣。</p>
+              </div>
+            </li>
+            <li>
+              <span class="interest-num">03</span>
+              <span class="interest-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8.5 7 3 12l5.5 5M15.5 7 21 12l-5.5 5M13.5 5l-3 14"></path>
+                </svg>
+              </span>
+              <div>
+                <h3>计算机基础</h3>
+                <p>具备一定的计算机操作与理解能力，学习过 C++，能较快适应相关课程与工具。</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section work" id="work" aria-labelledby="work-title">
+      <div class="section-label" data-reveal>
+        <span class="section-label__num">02</span>
+        <span class="section-label__rule" aria-hidden="true"></span>
+        <span class="section-label__en">SELECTED WORK</span>
+        <span class="section-label__zh">作品精选</span>
+        <span class="section-label__count">03 PROJECTS</span>
+      </div>
+
+      <div class="work-head">
+        <h2 class="work-title" id="work-title" data-kinetic data-reveal>作品，<br>是我的<em>试验场</em>。</h2>
+        <p class="work-intro" data-reveal style="--delay: .1s">从一张西部牌桌，到一块 AI 协作面板，再到一座可以直接攀爬的塔。三件作品，三种把想法变成可体验世界的方式。<br>点开封面，或者现在就爬上去。</p>
+      </div>
+
+      <nav class="work-index" aria-label="作品索引">
+        <span class="work-index__label" aria-hidden="true">REEL</span>
+        <div class="work-index__list">
+          <button class="work-index__item" type="button" data-jump="0">
+            <span class="work-index__num">01</span>
+            <span class="work-index__name">最后一手</span>
+            <span class="work-index__type">叙事游戏</span>
+          </button>
+          <button class="work-index__item" type="button" data-jump="1">
+            <span class="work-index__num">02</span>
+            <span class="work-index__name">蜂巢</span>
+            <span class="work-index__type">协作工具</span>
+          </button>
+          <button class="work-index__item" type="button" data-jump="2">
+            <span class="work-index__num">03</span>
+            <span class="work-index__name">上100层</span>
+            <span class="work-index__type">可玩网页</span>
+          </button>
+        </div>
+        <span class="work-index__track" aria-hidden="true"><i></i></span>
+      </nav>
+
+      <div class="projects">
+        <article class="project project--last" data-reveal>
+          <div class="project-media">
+            <img src="assets/posters/last-hand.jpg" width="1280" height="720" alt="《最后一手》概念影像：暖色逆光中，一位戴帽者的剪影" loading="lazy" decoding="async">
+            <video class="project-preview" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1">
+              <source src="a96ad355dae5e2a5f6372b601ccc46d0.mp4" type="video/mp4">
+            </video>
+            <span class="project-media__top" aria-hidden="true">
+              <span>01 / CONCEPT FILM</span>
+              <span>00:40</span>
+            </span>
+            <span class="project-media__play" aria-hidden="true"></span>
+            <span class="project-media__hint" aria-hidden="true">
+              <span class="hint-hover">HOVER TO PREVIEW</span>
+              <span class="hint-tap">TAP TO WATCH</span>
+              <span class="hint-action">CLICK TO WATCH ↗</span>
+            </span>
+            <a class="project-media__link" href="a96ad355dae5e2a5f6372b601ccc46d0.mp4" data-play="0" aria-label="播放作品《最后一手》"></a>
+          </div>
+
+          <div class="project-info">
+            <div class="project-meta">
+              <span>PROJECT 01</span>
+              <span>2026 / NARRATIVE GAME</span>
+            </div>
+            <h3 class="project-title" data-kinetic>最后一手</h3>
+            <p class="project-en">THE LAST HAND</p>
+            <p class="project-lead">1873 年，科罗拉多领地，灰溪镇。雪、煤油灯、一张绿呢桌。你带着二十美元和一副旧牌进门，换来一个座位，和三次坐下去的机会。</p>
+            <p class="project-copy">每人三张牌，两轮下注，没有公共牌。运气只占一半，另一半是读人：对手的每句交代，<strong>70% 是真话，30% 是误导</strong>。三幕、三个对手、三种赌注上限 $2 / $10 / $50——十分钟，一局牌，一张通缉令。</p>
+
+            <dl class="project-specs">
+              <div><dt>类别</dt><dd>短篇西部牌桌叙事游戏</dd></div>
+              <div><dt>制作工具</dt><dd>DeepSeek Harness · Claude · ChatGPT</dd></div>
+              <div><dt>片长</dt><dd>00:40</dd></div>
+            </dl>
+
+            <a class="project-action" href="a96ad355dae5e2a5f6372b601ccc46d0.mp4" data-play="0">
+              <span>观看作品</span>
+              <span class="project-action__arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="project project--hive" data-reveal>
+          <div class="project-media">
+            <img src="assets/posters/hive-ui.jpg" width="1280" height="720" alt="《蜂巢》产品界面：多智能体协作监控面板" loading="lazy" decoding="async">
+            <video class="project-preview" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1">
+              <source src="16b5f3142b47c6de63bca6cb53125b80.mp4" type="video/mp4">
+            </video>
+            <span class="project-media__top" aria-hidden="true">
+              <span>02 / PRODUCT FILM</span>
+              <span>00:36</span>
+            </span>
+            <span class="project-media__play" aria-hidden="true"></span>
+            <span class="project-media__hint" aria-hidden="true">
+              <span class="hint-hover">HOVER TO PREVIEW</span>
+              <span class="hint-tap">TAP TO WATCH</span>
+              <span class="hint-action">CLICK TO WATCH ↗</span>
+            </span>
+            <a class="project-media__link" href="16b5f3142b47c6de63bca6cb53125b80.mp4" data-play="1" aria-label="播放作品《蜂巢》"></a>
+          </div>
+
+          <div class="project-info">
+            <div class="project-meta">
+              <span>PROJECT 02</span>
+              <span>2026 / AI COLLABORATION</span>
+            </div>
+            <h3 class="project-title" data-kinetic>蜂巢</h3>
+            <p class="project-en">HIVE</p>
+            <p class="project-lead">一个主管 AI，带一队 AI。你只负责提要求和挑成员，主管建群、派活、盯进度、收回报。</p>
+            <p class="project-copy">蜂巢把协作搬进 DeepSeek Harness 侧栏：按项目分群隔离任务，一屏监控成员状态、所用工具与 token 消耗，@ 才唤醒、长报告落盘、每日预算兜底。<strong>解决串台、看不见、太贵。</strong>成员可接 DeepSeek，也可接 Claude、CodeBuddy、Codex 等模型或本机 CLI。</p>
+
+            <dl class="project-specs">
+              <div><dt>类别</dt><dd>AI 多智能体协作工具</dd></div>
+              <div><dt>制作工具</dt><dd>DeepSeek Harness · Claude<br>CodeBuddy · Codex</dd></div>
+              <div><dt>片长</dt><dd>00:36</dd></div>
+            </dl>
+
+            <a class="project-action" href="16b5f3142b47c6de63bca6cb53125b80.mp4" data-play="1">
+              <span>观看作品</span>
+              <span class="project-action__arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="project project--climb" data-reveal>
+          <div class="project-media project-media--game">
+            <img src="assets/posters/climb100.jpg" width="960" height="1600" alt="《上100层》游戏主菜单：普通模式、无尽模式与开始攀登按钮" loading="lazy" decoding="async">
+            <span class="game-rail game-rail--left" aria-hidden="true">A MAN MUST CLIMB 100 FLOORS</span>
+            <span class="game-rail game-rail--right" aria-hidden="true">KEYBOARD · TOUCH · LOCAL SAVE</span>
+            <span class="project-media__top" aria-hidden="true">
+              <span>03 / PLAYABLE IN BROWSER</span>
+              <span>V1.1.0</span>
+            </span>
+            <span class="project-media__play" aria-hidden="true"></span>
+            <span class="project-media__hint" aria-hidden="true">
+              <span class="hint-hover">CLICK TO PLAY</span>
+              <span class="hint-tap">TAP TO PLAY</span>
+              <span class="hint-action">OPEN THE ARCADE ↗</span>
+            </span>
+            <a class="project-media__link" href="games/climb100/index.html?desktop=1" data-game-play aria-label="游玩作品《上100层》"></a>
+          </div>
+
+          <div class="project-info">
+            <div class="project-meta">
+              <span>PROJECT 03</span>
+              <span>2026 / PLAYABLE GAME</span>
+            </div>
+            <h3 class="project-title" data-kinetic>上100层</h3>
+            <p class="project-en">CLIMB100 · V1.1.0</p>
+            <p class="project-lead">《是男人就上100层》是一款休闲攀爬类 Windows 桌面单机小游戏。现在，它的网页版就在这个页面里。</p>
+            <p class="project-copy">操控角色不断向上跳跃、躲避尖刺，挑战爬满 100 层。支持键盘与触屏操作，最高分本地存档，无需联网。</p>
+
+            <details class="project-archive">
+              <summary>
+                <span>制作与技术档案</span>
+                <span class="project-archive__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="project-archive__body">
+                <p>游戏主体为作者手写的单文件 HTML5 Canvas 页面（<code>web/index.html</code>，纯原生 HTML/CSS/JS，未使用任何游戏引擎）。桌面外壳 <code>app.py</code> 由 Python + pywebview（Edge Chromium 内核）编写，实现单实例锁、WebView2 运行库检测与独立存档目录。</p>
+                <p>配套 <code>manifest.webmanifest</code>、<code>web/icons/</code> 与 <code>app.ico</code> 图标资源、<code>version_info.txt</code> 版本信息、<code>Climb100.spec</code> 打包配置、<code>make_shortcut.ps1</code> 兼容启动快捷方式脚本、<code>capture_window.ps1</code> 与 <code>test_runner.py</code> 调试测试脚本，最终经 PyInstaller 打包为免安装单文件 <code>dist/Climb100.exe</code>。</p>
+              </div>
+            </details>
+
+            <dl class="project-specs">
+              <div><dt>类别</dt><dd>休闲攀爬 / 桌面单机</dd></div>
+              <div><dt>版本</dt><dd>v1.1.0 · 键盘 / 触屏</dd></div>
+              <div><dt>制作工具</dt><dd>HTML5 Canvas · Python · pywebview</dd></div>
+            </dl>
+
+            <a class="project-action project-action--game" href="games/climb100/index.html?desktop=1" data-game-play>
+              <span>开始游玩</span>
+              <span class="project-action__arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <span class="contact-glow" aria-hidden="true"></span>
+      <div class="section-label section-label--dark" data-reveal>
+        <span class="section-label__num">03</span>
+        <span class="section-label__rule" aria-hidden="true"></span>
+        <span class="section-label__en">CONTACT</span>
+        <span class="section-label__zh">联系我</span>
+      </div>
+
+      <div class="contact-main">
+        <div class="contact-heading" data-reveal>
+          <p class="contact-kicker">OPEN TO NEW IDEAS / 2026</p>
+          <h2 class="contact-title" id="contact-title" data-kinetic>一起做点<br><em>有意思的。</em></h2>
+        </div>
+
+        <div class="contact-details" data-reveal style="--delay: .1s">
+          <p class="contact-note">剪辑、游戏、数字影像，或者只是来打个招呼。<br>随时来信，我通常在。</p>
+
+          <div class="contact-list">
+            <div class="contact-item">
+              <span class="contact-item__label">EMAIL</span>
+              <a class="contact-item__value" href="mailto:114514@example.com">114514@example.com</a>
+              <button class="copy-btn" type="button" data-copy="114514@example.com" aria-label="复制邮箱地址">
+                <span>复制</span>
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="11" height="11" rx="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+              </button>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-item__label">PHONE</span>
+              <span class="contact-item__value">138xxxxxxx</span>
+              <button class="copy-btn" type="button" data-copy="138xxxxxxx" aria-label="复制电话号码">
+                <span>复制</span>
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="11" height="11" rx="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <p class="contact-based">BASED IN CHENGDU <span aria-hidden="true">/</span> FROM SHANGHAI</p>
+        </div>
+
+        <div class="contact-stamp" aria-hidden="true">
+          <svg viewBox="0 0 140 140" width="140" height="140">
+            <defs>
+              <path id="stamp-circle" d="M 70,70 m -49,0 a 49,49 0 1,1 98,0 a 49,49 0 1,1 -98,0"></path>
+            </defs>
+            <text>
+              <textPath href="#stamp-circle" startOffset="0">SAY HI · MAKE SOMETHING · SAY HI · MAKE SOMETHING · </textPath>
+            </text>
+          </svg>
+          <span class="contact-stamp__arrow">↗</span>
+        </div>
+      </div>
+
+      <div class="contact-meta">
+        <span class="contact-meta__item contact-meta__item--live"><i aria-hidden="true"></i>OPEN FOR COLLABORATION</span>
+        <span class="contact-meta__item">GMT+8 <span aria-hidden="true">/</span> 成都</span>
+        <span class="contact-meta__item">通常 24 小时内回复</span>
+        <span class="contact-meta__item contact-meta__item--end">REEL 2026</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__brand">huama<span>.</span></p>
+    <p>© 2026 HUAMA <span aria-hidden="true">/</span> DIGITAL MEDIA PORTFOLIO</p>
+    <a class="back-to-top" href="#top">回到顶部 <span aria-hidden="true">↑</span></a>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="一键回到顶部" aria-hidden="true" tabindex="-1">
+    <span class="to-top__text">回到顶部</span>
+    <span class="to-top__orb" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 18V6M6.5 11.5 12 6l5.5 5.5"></path>
+      </svg>
+    </span>
+  </button>
+
+  <audio
+    class="ambient-audio"
+    id="ambient-audio"
+    loop
+    preload="none"
+    aria-hidden="true"
+  >
+    <source src="assets/audio/huama-ambient-v2.ogg" type="audio/ogg">
+    <source src="assets/audio/huama-ambient-v2.mp3" type="audio/mpeg">
+  </audio>
+
+  <dialog class="cinema" id="theater" aria-labelledby="theater-title">
+    <div class="cinema__top">
+      <p class="cinema__kicker" id="theater-kicker">NOW PLAYING / PROJECT 01</p>
+      <div class="cinema__top-end">
+        <span class="cinema__code" aria-hidden="true">REEL 01 · 25 FPS</span>
+        <button class="cinema__close" id="theater-close" type="button" aria-label="关闭视频">
+          <span>关闭</span>
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="cinema__stage">
+      <video class="cinema__video" id="theater-video" controls playsinline preload="metadata"></video>
+      <button class="cinema__bigplay" type="button" data-cinema-bigplay aria-label="播放">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.2v13.6L19 12z"></path>
+        </svg>
+      </button>
+      <span class="cinema__hud" aria-hidden="true"><i></i>REC<b>25 FPS</b></span>
+
+      <div class="cinema__end" data-cinema-end hidden>
+        <div class="cinema__end-main">
+          <p class="cinema__end-kicker">END OF REEL <span aria-hidden="true">/</span> <b data-cinema-end-time>00:40</b></p>
+          <h3 class="cinema__end-title" data-cinema-end-title>最后一手</h3>
+          <p class="cinema__end-note" data-cinema-end-note></p>
+          <div class="cinema__end-actions">
+            <button class="cinema__end-next" type="button" data-cinema-end-next>
+              <span data-cinema-end-next-label>下一部 · 蜂巢</span>
+              <span aria-hidden="true">→</span>
+            </button>
+            <button class="cinema__end-replay" type="button" data-cinema-end-replay>重看本片</button>
+          </div>
+        </div>
+
+        <div class="cinema__end-aside" aria-hidden="true">
+          <span class="cinema__end-aside-label">NEXT ON REEL</span>
+          <img class="cinema__end-poster" data-cinema-end-poster src="assets/posters/hive-ui.jpg" alt="" loading="lazy" decoding="async">
+          <span class="cinema__end-aside-name" data-cinema-end-nextname>蜂巢</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="cinema__deck">
+      <button class="cinema__btn" type="button" data-cinema-toggle aria-label="播放">
+        <svg class="cinema__icon cinema__icon--play" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.2v13.6L19 12z"></path>
+        </svg>
+        <svg class="cinema__icon cinema__icon--pause" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M9.5 5v14M14.5 5v14"></path>
+        </svg>
+      </button>
+
+      <span class="cinema__clock" data-cinema-clock>00:00:00:00</span>
+
+      <div class="cinema__scrub" data-cinema-scrub tabindex="0" role="slider" aria-label="播放进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div class="cinema__strip" data-cinema-strip aria-hidden="true"></div>
+        <div class="cinema__strip cinema__strip--lit" data-cinema-strip-lit aria-hidden="true"></div>
+        <span class="cinema__playhead" data-cinema-head aria-hidden="true"></span>
+      </div>
+
+      <span class="cinema__dur" data-cinema-dur>00:40</span>
+
+      <button class="cinema__btn" type="button" data-cinema-mute aria-label="静音">
+        <svg class="cinema__icon cinema__icon--sound" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 9.5h3.2L12 5.8v12.4L7.2 14.5H4zM16 9.4a3.6 3.6 0 0 1 0 5.2M18.6 7a7 7 0 0 1 0 10"></path>
+        </svg>
+        <svg class="cinema__icon cinema__icon--mute" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 9.5h3.2L12 5.8v12.4L7.2 14.5H4zM16.5 9.5l5 5M21.5 9.5l-5 5"></path>
+        </svg>
+      </button>
+
+      <button class="cinema__btn" type="button" data-cinema-full aria-label="全屏">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="cinema__foot">
+      <div class="cinema__meta">
+        <p class="cinema__category" id="theater-category">NARRATIVE GAME / 00:40</p>
+        <h2 class="cinema__title" id="theater-title">最后一手</h2>
+      </div>
+      <button class="cinema__next" id="theater-next" type="button">
+        <span class="theater__next-label">下个作品</span>
+        <span class="cinema__next-arrow" aria-hidden="true">→</span>
+      </button>
+    </div>
+  </dialog>
+
+  <dialog class="theater arcade" id="arcade" aria-labelledby="arcade-title">
+    <div class="arcade__head">
+      <div>
+        <p class="arcade__kicker">PLAYABLE BUILD / CLIMB100</p>
+        <h2 class="arcade__title" id="arcade-title">上100层</h2>
+      </div>
+      <button class="arcade__close" id="arcade-close" type="button" aria-label="退出游戏">
+        <span>退出游戏</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6 6 18"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="arcade__body">
+      <div class="arcade__stage">
+        <iframe
+          class="arcade__frame"
+          id="arcade-frame"
+          title="是男人就上100层 · 游戏"
+          data-src="games/climb100/index.html?desktop=1"
+          allow="autoplay; fullscreen"
+          allowfullscreen
+          tabindex="0"
+        ></iframe>
+        <div class="arcade__loading" id="arcade-loading" role="status" aria-live="polite">
+          <span class="arcade__loading-dot" aria-hidden="true"></span>
+          <span>LOADING GAME</span>
+        </div>
+      </div>
+
+      <aside class="arcade__side">
+        <p class="arcade__side-kicker">HOW TO PLAY</p>
+        <h3 class="arcade__side-title">向上，不要停。</h3>
+        <dl class="arcade__controls">
+          <div><dt>移动</dt><dd>A / D · ← / →</dd></div>
+          <div><dt>跳跃</dt><dd>SPACE / W / ↑</dd></div>
+          <div><dt>触屏</dt><dd>屏幕下方按钮</dd></div>
+        </dl>
+        <p class="arcade__note">轻按小跳，长按跳更高。点击游戏画面后，键盘操作会自动交给游戏；最高分保存在本地，无需联网。</p>
+        <p class="arcade__scroll-note"><span aria-hidden="true"></span>游戏期间页面滚动已锁定</p>
+        <a class="arcade__external" href="games/climb100/index.html?desktop=1" target="_blank" rel="noopener">
+          在新标签页打开游戏 <span aria-hidden="true">↗</span>
+        </a>
+      </aside>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+  <script src="enhance.js" defer></script>
+</body>
+</html>
