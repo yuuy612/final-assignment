@@ -147,7 +147,7 @@ graph TD
   A：网页内播放依赖相对路径引用，需保持整个 `last/` 目录结构完整。
 
 - **Q：怎么进入小游戏？**
-  A：小游戏入口位于 `games/index.html`，从主页对应板块跳转即可。
+  A：小游戏入口位于 `games/climb100/index.html`，从主页对应板块跳转即可。
 
 </details>
 
