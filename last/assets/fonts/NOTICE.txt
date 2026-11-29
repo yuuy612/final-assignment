@@ -1,0 +1,12 @@
+Bundled webfonts in this folder are subsets of open-source fonts:
+- huama-sans.woff2 — Noto Sans SC (variable), SIL Open Font License 1.1
+  https://github.com/notofonts/noto-cjk
+- huama-serif.woff2 — Noto Serif SC (variable), SIL Open Font License 1.1
+  https://github.com/notofonts/noto-cjk
+- huama-display.woff2 — Archivo Black, SIL Open Font License 1.1
+  https://github.com/google/fonts/tree/main/ofl/archivoblack
+- huama-mono.woff2 — IBM Plex Mono, SIL Open Font License 1.1
+  https://github.com/google/fonts/tree/main/ofl/ibmplexmono
+
+The subsets contain only the glyphs used by this portfolio. The fonts remain
+under the SIL Open Font License; the remainder of the site is original work.
